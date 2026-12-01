@@ -1,18 +1,12 @@
+---
+
+# 🐉 welcome.
 
 ---
 
-# 🐉 Bem-vindo.
+## Stack & Tools
 
-<!--<div align="center">
-  <a href="https://github.com/jhonxl"></a>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jhonxl&layout=compact&langs_count=7&theme=dark"/>
-</div>-->
-
----
-
-## 🔥 Stack & Ferramentas (Offensive Security)
-
-<div style="display: inline_block"><br>
+<div>
 
   <!-- Kali -->
   <img height="40" src="https://cdn.simpleicons.org/kalilinux/blue" title="Kali Linux"/>
@@ -21,7 +15,7 @@
   <!-- Metasploit -->
   <img height="40" src="https://cdn.simpleicons.org/metasploit/white" title="Metasploit Framework"/>
   <!-- Nmap -->
-  <img height="40" src="https://cdn.simpleicons.org/gnometerminal/white" title="Nmap"/>
+  <img height="40" src="https://cdn.simpleicons.org/gnometerminal/white" title="Terminal"/>
   <!-- Linux -->
   <img height="40" src="https://cdn.simpleicons.org/linux/black" title="Linux"/>
   <!-- Python -->
@@ -33,35 +27,16 @@
 
 ---
 
-**Hacker Ético | Pentester | Red Team**
-
-🔎 Especializado em **Web Application Security**, atuando em:
-
-* Pentest ofensivo (OWASP Top 10 / API Security)
-* Identificação e exploração de vulnerabilidades
-* Bypass de autenticação, WAF e filtros
-* Recon avançado, automação e exploração
-* Red Team com foco em aplicação e superfícies expostas
+**Security Information**
 
 ---
 
-## 🛡️ Badges
-
-![Pentester](https://img.shields.io/badge/Pentester-Ethical_Hacking-red?style=for-the-badge\&logo=kalilinux)
-![Red Team](https://img.shields.io/badge/Red%20Team-Offensive%20Ops-black?style=for-the-badge\&logo=proxmox)
+![Ethical Hacking](https://img.shields.io/badge/Ethical_Hacking-red?style=for-the-badge&logo=kalilinux)
 
 ---
 
-## 🌐 Redes
-
-<div>
-  <a href="https://instagram.com/_jhonrr?igshid=YmMyMTA2M2Y=" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/jhonxl" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-</div>
+<a href="https://www.linkedin.com/in/jhonxl" target="_blank">
+  <img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
 
 ---
-
